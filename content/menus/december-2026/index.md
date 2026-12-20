@@ -6,7 +6,7 @@ tags: [
     
 ]
 cover:
-    image: 
+    image: cranberry.jpg
 service: 
 subservice: 
 ---
@@ -16,8 +16,6 @@ Thanksgiving took center stage to close out November, and, in its way, bled into
 I hosted again this year, and it came together nicely. The usual suspects all worked about as well as they have in previous years. I continue to be a big fan of doping the cranberry sauce with ginger. It fades nicely into the background while adding a nice bit of extra complexity. I didn't quite get the level of uniformity I was hoping for on the brioche rolls, but that didn't really impact the flavor at all.
 
 ![Brussels sprouts](sprouts.jpg)
-
-![Cranberry sauce](cranberry.jpg)
 
 ![Brioche rolls](rolls.jpg)
 
